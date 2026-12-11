@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Молитвослов — православный молитвослов для Android</title>
+  <meta name="description" content="Утреннее и вечернее правило, акафисты, церковный календарь и чтения дня. Бесплатно, без рекламы, работает без интернета.">
+  <link rel="icon" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .shots { display: flex; gap: 14px; justify-content: center; margin: 36px 0 8px; }
+    .shots img {
+      width: 31%; max-width: 200px; border-radius: 14px;
+      border: 1px solid var(--line); box-shadow: 0 8px 28px rgba(60, 35, 10, 0.16);
+    }
+    .shots img:nth-child(2) { transform: translateY(-14px); }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <img src="icon.png" alt="Значок приложения «Молитвослов»">
+      <h1><span class="initial">М</span>олитвослов</h1>
+      <p class="tagline">Молитвы на каждый день — в духе старинной церковной книги</p>
+      <div class="buttons" style="justify-content:center">
+        <!-- Ссылка заработает после публикации в Google Play -->
+        <a class="button" href="https://play.google.com/store/apps/details?id=app.molitvoslov">Скачать в Google Play</a>
+      </div>
+    </header>
+
+    <div class="shots">
+      <img src="home.jpg" alt="Экран «Днесь»: праздник дня и молитвенное правило">
+      <img src="reader.jpg" alt="Чтение утренних молитв на церковнославянском">
+      <img src="catalog.jpg" alt="Каталог молитв">
+    </div>
+
+    <p class="eyebrow">О приложении</p>
+    <h2>Всё для домашней молитвы</h2>
+    <ul>
+      <li>Утреннее и вечернее правило, молитвы ко Причастию, на разные нужды.</li>
+      <li>Акафисты Господу, Богородице и святым.</li>
+      <li>Церковный календарь: праздники, святые, посты, Апостол и Евангелие дня.</li>
+      <li>Церковнославянский текст гражданским шрифтом с ударениями и словарём устаревших слов.</li>
+      <li>Чтение вслух, крупный шрифт, напоминания о правиле, чётки.</li>
+      <li>Работает без интернета. Бесплатно и без рекламы.</li>
+    </ul>
+
+    <p class="eyebrow" id="support">Поддержать</p>
+    <h2>Помочь развитию молитвослова</h2>
+    <p>
+      Приложение бесплатное и останется таким. Если оно вам помогает, вы можете поддержать его добровольным пожертвованием.
+    </p>
+    <div class="card">
+      <strong>В приложении</strong>
+      <p class="muted" style="margin:6px 0 0">
+        «Настройки» → «Поддержать». Оплата проходит через Google Play.
+      </p>
+    </div>
+    <p class="small">Благодарим за каждую молитву и каждую помощь. Спаси Господи!</p>
+
+    <p class="eyebrow">Источники</p>
+    <p class="muted">
+      Тексты молитв, акафистов и календаря — по материалам «Азбуки веры» (<a href="https://azbyka.ru/">azbyka.ru</a>);
+      Священное Писание — в Синодальном переводе. Иконы и картины — из Wikimedia Commons, общественное достояние.
+    </p>
+
+    <p class="ornament">✦ ✠ ✦</p>
+
+    <footer>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <br>© 2026 Молитвослов
+    </footer>
+  </main>
+</body>
+</html>
